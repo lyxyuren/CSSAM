@@ -1,0 +1,121 @@
+{M³RRSIS-D}	{unc}	{aerialImageDataset/val/images/vienna35_row5_col1.png}	{The white roofed building above the swimming pool}	{aerialImageDataset/val/images/vienna35_row5_col1-12638.png}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08017.jpg}	{The smallest ship located on the sea surface}	{DIOR/val/images/08017-18362.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08050.jpg}	{The playground located below the silver building in the upper left corner of the image}	{DIOR/val/images/08050-18400.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08053.jpg}	{The largest building located above the football field}	{DIOR/val/images/08053-18406.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08075.jpg}	{The tennis court located in the upper left corner of the largest black roofed building}	{DIOR/val/images/08075-18416.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08155.jpg}	{The largest audience seat located in the upper right corner of the brown building}	{DIOR/val/images/08155-18496.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08179.jpg}	{Children's playground located above the parking lot}	{DIOR/val/images/08179-18521.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08195.jpg}	{Parking lot located above the basketball court}	{DIOR/val/images/08195-18549.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08206.jpg}	{The smallest baseball field located above the pond}	{DIOR/val/images/08206-18560.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08206.jpg}	{The largest baseball field located below the pond}	{DIOR/val/images/08206-18559.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08428.jpg}	{Tennis court located on the right side of the parking lot}	{DIOR/val/images/08428-18708.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08453.jpg}	{The football field located on the left side of the white car}	{DIOR/val/images/08453-18728.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08515.jpg}	{Swimming pool located above badminton}	{DIOR/val/images/08515-18772.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08515.jpg}	{The square shaped building located in the upper right corner of the badminton court}	{DIOR/val/images/08515-18771.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08527.jpg}	{Parking lot located in the upper right corner of the tennis court}	{DIOR/val/images/08527-18775.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08537.jpg}	{The playground located on the right side of the audience seat}	{DIOR/val/images/08537-18787.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08562.jpg}	{The white sedan located above the blue pickup truck}	{DIOR/val/images/08562-18840.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08577.jpg}	{Parking lot located on the left side of the building}	{DIOR/val/images/08577-18866.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08651.jpg}	{The rugby field located in the middle of the spectator stands on both sides}	{DIOR/val/images/08651-18926.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08682.jpg}	{The football field located on the left side of the smallest spectator stand}	{DIOR/val/images/08682-18931.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08706.jpg}	{The silver vehicle located in the upper left corner of the red sedan}	{DIOR/val/images/08706-18961.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08751.jpg}	{The largest building located on the left side of the through road}	{DIOR/val/images/08751-19001.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/08795.jpg}	{Parking lot located on the right side of the vehicle}	{DIOR/val/images/08795-19052.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09030.jpg}	{Located in the lower right corner of the smallest audience seat on the football field}	{DIOR/val/images/09030-19161.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09117.jpg}	{A red ship parked at sea}	{DIOR/val/images/09117-19196.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09117.jpg}	{The largest white ship parked at sea}	{DIOR/val/images/09117-19197.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09162.jpg}	{Parking lot located above the tennis court}	{DIOR/val/images/09162-19205.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09363.jpg}	{A court consisting of two tennis courts located on the left side of a volleyball court}	{DIOR/val/images/09363-19396.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09363.jpg}	{A field consisting of four blue and green tennis courts located above the football field}	{DIOR/val/images/09363-19393.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09373.jpg}	{The smallest building located at the bottom left of the swimming pool}	{DIOR/val/images/09373-19407.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09373.jpg}	{The basketball court located above the parking lot}	{DIOR/val/images/09373-19402.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09373.jpg}	{The largest building located above the smallest building}	{DIOR/val/images/09373-19406.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09373.jpg}	{The swimming pool located on the left side of the basketball court}	{DIOR/val/images/09373-19403.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09373.jpg}	{Tennis court located on the right side of the swimming pool}	{DIOR/val/images/09373-19401.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09396.jpg}	{The smallest baseball field located between the tennis court and the football field on the right side of the image}	{DIOR/val/images/09396-19431.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09396.jpg}	{The largest baseball field located on the left side of the smallest tennis court}	{DIOR/val/images/09396-19430.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09523.jpg}	{Tennis court located in the upper left corner of the parking lot}	{DIOR/val/images/09523-19538.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09617.jpg}	{The spectator stand located on the left side of the baseball field}	{DIOR/val/images/09617-19638.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09617.jpg}	{Tennis court located on the left side of the baseball field}	{DIOR/val/images/09617-19636.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09617.jpg}	{The baseball field located on the right side of the football field}	{DIOR/val/images/09617-19640.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09617.jpg}	{The football field located above the tennis court}	{DIOR/val/images/09617-19637.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09658.jpg}	{Swimming pool located above the parking lot}	{DIOR/val/images/09658-19684.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09702.jpg}	{White truck located at the bottom right corner of the gray roof building above the image}	{DIOR/val/images/09702-19726.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09702.jpg}	{The gray roof building located between the tennis court and the gray roof building}	{DIOR/val/images/09702-19724.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09759.jpg}	{The blue sedan parked in the parking lot}	{DIOR/val/images/09759-19775.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09781.jpg}	{The football field located on the right side of the tennis court}	{DIOR/val/images/09781-19793.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09791.jpg}	{The blue sedan located in the parking lot}	{DIOR/val/images/09791-19820.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09809.jpg}	{Aircraft parked on the apron}	{DIOR/val/images/09809-19841.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/09944.jpg}	{The black sedan located on the left side of the light blue sedan}	{DIOR/val/images/09944-20009.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10026.jpg}	{Tennis court located on the left side of the gray roofed building}	{DIOR/val/images/10026-20087.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10037.jpg}	{The basketball court located on the left side of the through road}	{DIOR/val/images/10037-20097.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10037.jpg}	{A dark grey roofed building located on the left side of the through road}	{DIOR/val/images/10037-20098.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10080.jpg}	{Parking lot located above the baseball field}	{DIOR/val/images/10080-20146.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10084.jpg}	{The playground located above the largest building}	{DIOR/val/images/10084-20158.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10096.jpg}	{Parking lot located above the basketball court}	{DIOR/val/images/10096-20174.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10136.jpg}	{The basketball court located on the left side of the road}	{DIOR/val/images/10136-20215.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10158.jpg}	{The black car in the middle of the lawn on both sides}	{DIOR/val/images/10158-20242.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10158.jpg}	{The red car located in the upper right corner of the white pickup truck}	{DIOR/val/images/10158-20241.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10158.jpg}	{White pickup truck located under the left lawn}	{DIOR/val/images/10158-20240.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10168.jpg}	{Red vehicles located above the through road}	{DIOR/val/images/10168-20265.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10168.jpg}	{Silver vehicles located above the through road}	{DIOR/val/images/10168-20264.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10181.jpg}	{The rugby field on the left side of the smallest baseball field}	{DIOR/val/images/10181-20275.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10187.jpg}	{The baseball field located in the lower right corner of the largest football field}	{DIOR/val/images/10187-20288.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10269.jpg}	{The blue sedan parked in the parking space}	{DIOR/val/images/10269-20361.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10355.jpg}	{The white car located on the left side of the black car}	{DIOR/val/images/10355-20463.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10355.jpg}	{A black car located above the road that runs through the image}	{DIOR/val/images/10355-20464.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10514.jpg}	{The gray car located in the upper left corner of the trash can}	{DIOR/val/images/10514-20567.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10514.jpg}	{The red car located at the bottom left of the trash can}	{DIOR/val/images/10514-20568.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10514.jpg}	{The white car located at the bottom left of the trash can}	{DIOR/val/images/10514-20566.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10533.jpg}	{The shot put field located on the right side of the baseball field}	{DIOR/val/images/10533-20579.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10535.jpg}	{The red sedan located on the right side of the white car}	{DIOR/val/images/10535-20590.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10812.jpg}	{The black car located on the right side of the gray car}	{DIOR/val/images/10812-20788.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10876.jpg}	{The largest building located on the left side of the baseball field}	{DIOR/val/images/10876-20824.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/10905.jpg}	{The football field located at the bottom left of the smallest gray building}	{DIOR/val/images/10905-20846.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11042.jpg}	{Aircraft located beneath the building}	{DIOR/val/images/11042-20915.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11042.jpg}	{Parking lot located below the building}	{DIOR/val/images/11042-20917.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11042.jpg}	{The smallest lawn located beneath the aircraft}	{DIOR/val/images/11042-20918.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11042.jpg}	{Buildings located above the parking lot}	{DIOR/val/images/11042-20916.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11042.jpg}	{The largest lawn located on the right side of the aircraft}	{DIOR/val/images/11042-20919.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11046.jpg}	{The largest gray building located in the upper right corner of the football field}	{DIOR/val/images/11046-20922.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11046.jpg}	{The baseball field located beneath the largest building}	{DIOR/val/images/11046-20921.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11072.jpg}	{The blue swimming pool located on the left side of the parking lot}	{DIOR/val/images/11072-20945.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11072.jpg}	{Parking lot located on the left side of the playground}	{DIOR/val/images/11072-20946.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11083.jpg}	{The largest dark gray building on the right side of the baseball field}	{DIOR/val/images/11083-20952.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11083.jpg}	{The baseball field located in the lower left corner of the parking lot}	{DIOR/val/images/11083-20951.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11185.jpg}	{The largest spectator stand located above the football field}	{DIOR/val/images/11185-20988.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11185.jpg}	{The football field located above the smallest spectator stand}	{DIOR/val/images/11185-20985.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11233.jpg}	{Tennis court located on the left side of the white building}	{DIOR/val/images/11233-21011.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11233.jpg}	{A baseball field located above a tennis court}	{DIOR/val/images/11233-21012.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11335.jpg}	{The red car located in the upper right corner of the white roofed building}	{DIOR/val/images/11335-21077.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11392.jpg}	{The football field located above the gray spectator stand}	{DIOR/val/images/11392-21105.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11397.jpg}	{A tennis court located in the upper right corner of a small baseball field}	{DIOR/val/images/11397-21114.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11397.jpg}	{Rugby field located below the parking lot}	{DIOR/val/images/11397-21111.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11509.jpg}	{Parking lot located on the left side of the building}	{DIOR/val/images/11509-21144.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11509.jpg}	{Tennis court located on the left side of the parking lot}	{DIOR/val/images/11509-21139.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11564.jpg}	{The rugby field located in the middle of the audience seat}	{DIOR/val/images/11564-21175.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11614.jpg}	{A white sedan located beneath the road that runs through the image}	{DIOR/val/images/11614-21212.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11614.jpg}	{The truck located in the upper right corner of the white sedan}	{DIOR/val/images/11614-21210.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11636.jpg}	{The smallest baseball field located below the parking lot}	{DIOR/val/images/11636-21226.jpg}
+{M³RRSIS-D}	{unc}	{DIOR/val/images/11636.jpg}	{The largest baseball field located on the left side of the parking lot}	{DIOR/val/images/11636-21225.jpg}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P0131.png}	{Tennis court located below the parking lot}	{DOTAV2/val/images/P0131-22608.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P0143.png}	{The largest building located beneath the lake}	{DOTAV2/val/images/P0143-22616.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P0242.png}	{The basketball court below the football field}	{DOTAV2/val/images/P0242-22674.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P0242.png}	{The football field located above the basketball court}	{DOTAV2/val/images/P0242-22675.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P0673.png}	{The football field on the right side of the baseball field}	{DOTAV2/val/images/P0673-22833.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P0673.png}	{Tennis court located above the white building}	{DOTAV2/val/images/P0673-22832.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P0673.png}	{The baseball field located in the upper left corner of the tennis court}	{DOTAV2/val/images/P0673-22834.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P0673.png}	{The white building located below the basketball court}	{DOTAV2/val/images/P0673-22830.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P2011.png}	{A football field located above a baseball field}	{DOTAV2/val/images/P2011-22938.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P2121.png}	{The tennis court below the baseball field}	{DOTAV2/val/images/P2121-22950.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P2121.png}	{A baseball field located above a tennis court}	{DOTAV2/val/images/P2121-22952.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P2121.png}	{The football field located on the left side of the tennis court}	{DOTAV2/val/images/P2121-22953.png}
+{M³RRSIS-D}	{unc}	{DOTAV2/val/images/P2595.png}	{The spectator stand located on the right side of the tennis court}	{DOTAV2/val/images/P2595-23012.png}
+{M³RRSIS-D}	{unc}	{potsdam/val/images/top_potsdam_7_11_RGB_row0_col3.png}	{Dark red vehicle located on the left side of the orange roofed building}	{potsdam/val/images/top_potsdam_7_11_RGB_row0_col3-25720.png}
+{M³RRSIS-D}	{unc}	{potsdam/val/images/top_potsdam_7_11_RGB_row0_col3.png}	{The bright red sedan located on the left side of the orange roofed building}	{potsdam/val/images/top_potsdam_7_11_RGB_row0_col3-25719.png}
+{M³RRSIS-D}	{unc}	{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8.png}	{A blue sedan located in a roadside parking space}	{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8-25769.png}
+{M³RRSIS-D}	{unc}	{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8.png}	{The light gray sedan located at the bottom left of the red car}	{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8-25773.png}
+{M³RRSIS-D}	{unc}	{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8.png}	{The white sedan located on the left side of the light gray sedan}	{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8-25772.png}
+{M³RRSIS-D}	{unc}	{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8.png}	{A red sedan driving on a continuous road}	{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8-25898.png}
+{M³RRSIS-D}	{unc}	{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8.png}	{The blue vehicle located at the bottom left of the largest orange building}	{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8-25900.png}
+{M³RRSIS-D}	{unc}	{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8.png}	{The largest orange roof building located above the orange sedan}	{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8-25895.png}

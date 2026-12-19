@@ -1,0 +1,2664 @@
+[
+  {
+    "ref_id": 84299,
+    "image_id": 4921,
+    "ann_id": 30220,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84299
+    ],
+    "sentences": [
+      {
+        "sent_id": 84299,
+        "raw": "The white roofed building above the swimming pool"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 1,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{aerialImageDataset/val/images/vienna35_row5_col1.png}\t{The white roofed building above the swimming pool}\t{aerialImageDataset/val/images/vienna35_row5_col1-12638.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84300,
+    "image_id": 4936,
+    "ann_id": 30315,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84300
+    ],
+    "sentences": [
+      {
+        "sent_id": 84300,
+        "raw": "The smallest ship located on the sea surface"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 2,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08017.jpg}\t{The smallest ship located on the sea surface}\t{DIOR/val/images/08017-18362.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84301,
+    "image_id": 4944,
+    "ann_id": 30356,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84301
+    ],
+    "sentences": [
+      {
+        "sent_id": 84301,
+        "raw": "The playground located below the silver building in the upper left corner of the image"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 3,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08050.jpg}\t{The playground located below the silver building in the upper left corner of the image}\t{DIOR/val/images/08050-18400.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84302,
+    "image_id": 4945,
+    "ann_id": 30360,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84302
+    ],
+    "sentences": [
+      {
+        "sent_id": 84302,
+        "raw": "The largest building located above the football field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 4,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08053.jpg}\t{The largest building located above the football field}\t{DIOR/val/images/08053-18406.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84303,
+    "image_id": 4947,
+    "ann_id": 30377,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84303
+    ],
+    "sentences": [
+      {
+        "sent_id": 84303,
+        "raw": "The tennis court located in the upper left corner of the largest black roofed building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 5,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08075.jpg}\t{The tennis court located in the upper left corner of the largest black roofed building}\t{DIOR/val/images/08075-18416.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84304,
+    "image_id": 4960,
+    "ann_id": 30446,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84304
+    ],
+    "sentences": [
+      {
+        "sent_id": 84304,
+        "raw": "The largest audience seat located in the upper right corner of the brown building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 6,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08155.jpg}\t{The largest audience seat located in the upper right corner of the brown building}\t{DIOR/val/images/08155-18496.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84305,
+    "image_id": 4964,
+    "ann_id": 30477,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84305
+    ],
+    "sentences": [
+      {
+        "sent_id": 84305,
+        "raw": "Children's playground located above the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 7,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08179.jpg}\t{Children's playground located above the parking lot}\t{DIOR/val/images/08179-18521.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84306,
+    "image_id": 4968,
+    "ann_id": 30506,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84306
+    ],
+    "sentences": [
+      {
+        "sent_id": 84306,
+        "raw": "Parking lot located above the basketball court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 8,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08195.jpg}\t{Parking lot located above the basketball court}\t{DIOR/val/images/08195-18549.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84307,
+    "image_id": 4970,
+    "ann_id": 30517,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84307
+    ],
+    "sentences": [
+      {
+        "sent_id": 84307,
+        "raw": "The smallest baseball field located above the pond"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 9,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08206.jpg}\t{The smallest baseball field located above the pond}\t{DIOR/val/images/08206-18560.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84308,
+    "image_id": 4970,
+    "ann_id": 30518,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84308
+    ],
+    "sentences": [
+      {
+        "sent_id": 84308,
+        "raw": "The largest baseball field located below the pond"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 10,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08206.jpg}\t{The largest baseball field located below the pond}\t{DIOR/val/images/08206-18559.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84309,
+    "image_id": 5000,
+    "ann_id": 30663,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84309
+    ],
+    "sentences": [
+      {
+        "sent_id": 84309,
+        "raw": "Tennis court located on the right side of the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 11,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08428.jpg}\t{Tennis court located on the right side of the parking lot}\t{DIOR/val/images/08428-18708.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84310,
+    "image_id": 5003,
+    "ann_id": 30683,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84310
+    ],
+    "sentences": [
+      {
+        "sent_id": 84310,
+        "raw": "The football field located on the left side of the white car"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 12,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08453.jpg}\t{The football field located on the left side of the white car}\t{DIOR/val/images/08453-18728.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84311,
+    "image_id": 5012,
+    "ann_id": 30722,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84311
+    ],
+    "sentences": [
+      {
+        "sent_id": 84311,
+        "raw": "Swimming pool located above badminton"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 13,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08515.jpg}\t{Swimming pool located above badminton}\t{DIOR/val/images/08515-18772.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84312,
+    "image_id": 5012,
+    "ann_id": 30723,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84312
+    ],
+    "sentences": [
+      {
+        "sent_id": 84312,
+        "raw": "The square shaped building located in the upper right corner of the badminton court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 14,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08515.jpg}\t{The square shaped building located in the upper right corner of the badminton court}\t{DIOR/val/images/08515-18771.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84313,
+    "image_id": 5014,
+    "ann_id": 30733,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84313
+    ],
+    "sentences": [
+      {
+        "sent_id": 84313,
+        "raw": "Parking lot located in the upper right corner of the tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 15,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08527.jpg}\t{Parking lot located in the upper right corner of the tennis court}\t{DIOR/val/images/08527-18775.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84314,
+    "image_id": 5017,
+    "ann_id": 30747,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84314
+    ],
+    "sentences": [
+      {
+        "sent_id": 84314,
+        "raw": "The playground located on the right side of the audience seat"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 16,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08537.jpg}\t{The playground located on the right side of the audience seat}\t{DIOR/val/images/08537-18787.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84315,
+    "image_id": 5025,
+    "ann_id": 30793,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84315
+    ],
+    "sentences": [
+      {
+        "sent_id": 84315,
+        "raw": "The white sedan located above the blue pickup truck"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 17,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08562.jpg}\t{The white sedan located above the blue pickup truck}\t{DIOR/val/images/08562-18840.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84316,
+    "image_id": 5029,
+    "ann_id": 30826,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84316
+    ],
+    "sentences": [
+      {
+        "sent_id": 84316,
+        "raw": "Parking lot located on the left side of the building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 18,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08577.jpg}\t{Parking lot located on the left side of the building}\t{DIOR/val/images/08577-18866.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84317,
+    "image_id": 5040,
+    "ann_id": 30883,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84317
+    ],
+    "sentences": [
+      {
+        "sent_id": 84317,
+        "raw": "The rugby field located in the middle of the spectator stands on both sides"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 19,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08651.jpg}\t{The rugby field located in the middle of the spectator stands on both sides}\t{DIOR/val/images/08651-18926.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84318,
+    "image_id": 5042,
+    "ann_id": 30891,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84318
+    ],
+    "sentences": [
+      {
+        "sent_id": 84318,
+        "raw": "The football field located on the left side of the smallest spectator stand"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 20,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08682.jpg}\t{The football field located on the left side of the smallest spectator stand}\t{DIOR/val/images/08682-18931.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84319,
+    "image_id": 5046,
+    "ann_id": 30910,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84319
+    ],
+    "sentences": [
+      {
+        "sent_id": 84319,
+        "raw": "The silver vehicle located in the upper left corner of the red sedan"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 21,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08706.jpg}\t{The silver vehicle located in the upper left corner of the red sedan}\t{DIOR/val/images/08706-18961.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84320,
+    "image_id": 5053,
+    "ann_id": 30956,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84320
+    ],
+    "sentences": [
+      {
+        "sent_id": 84320,
+        "raw": "The largest building located on the left side of the through road"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 22,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08751.jpg}\t{The largest building located on the left side of the through road}\t{DIOR/val/images/08751-19001.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84321,
+    "image_id": 5061,
+    "ann_id": 31008,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84321
+    ],
+    "sentences": [
+      {
+        "sent_id": 84321,
+        "raw": "Parking lot located on the right side of the vehicle"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 23,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/08795.jpg}\t{Parking lot located on the right side of the vehicle}\t{DIOR/val/images/08795-19052.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84322,
+    "image_id": 5079,
+    "ann_id": 31124,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84322
+    ],
+    "sentences": [
+      {
+        "sent_id": 84322,
+        "raw": "Located in the lower right corner of the smallest audience seat on the football field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 24,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09030.jpg}\t{Located in the lower right corner of the smallest audience seat on the football field}\t{DIOR/val/images/09030-19161.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84323,
+    "image_id": 5086,
+    "ann_id": 31151,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84323
+    ],
+    "sentences": [
+      {
+        "sent_id": 84323,
+        "raw": "A red ship parked at sea"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 25,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09117.jpg}\t{A red ship parked at sea}\t{DIOR/val/images/09117-19196.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84324,
+    "image_id": 5086,
+    "ann_id": 31152,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84324
+    ],
+    "sentences": [
+      {
+        "sent_id": 84324,
+        "raw": "The largest white ship parked at sea"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 26,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09117.jpg}\t{The largest white ship parked at sea}\t{DIOR/val/images/09117-19197.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84325,
+    "image_id": 5088,
+    "ann_id": 31162,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84325
+    ],
+    "sentences": [
+      {
+        "sent_id": 84325,
+        "raw": "Parking lot located above the tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 27,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09162.jpg}\t{Parking lot located above the tennis court}\t{DIOR/val/images/09162-19205.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84326,
+    "image_id": 5129,
+    "ann_id": 31354,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84326
+    ],
+    "sentences": [
+      {
+        "sent_id": 84326,
+        "raw": "A court consisting of two tennis courts located on the left side of a volleyball court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 28,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09363.jpg}\t{A court consisting of two tennis courts located on the left side of a volleyball court}\t{DIOR/val/images/09363-19396.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84327,
+    "image_id": 5129,
+    "ann_id": 31355,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84327
+    ],
+    "sentences": [
+      {
+        "sent_id": 84327,
+        "raw": "A field consisting of four blue and green tennis courts located above the football field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 29,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09363.jpg}\t{A field consisting of four blue and green tennis courts located above the football field}\t{DIOR/val/images/09363-19393.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84328,
+    "image_id": 5130,
+    "ann_id": 31360,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84328
+    ],
+    "sentences": [
+      {
+        "sent_id": 84328,
+        "raw": "The smallest building located at the bottom left of the swimming pool"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 30,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09373.jpg}\t{The smallest building located at the bottom left of the swimming pool}\t{DIOR/val/images/09373-19407.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84329,
+    "image_id": 5130,
+    "ann_id": 31361,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84329
+    ],
+    "sentences": [
+      {
+        "sent_id": 84329,
+        "raw": "The basketball court located above the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 31,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09373.jpg}\t{The basketball court located above the parking lot}\t{DIOR/val/images/09373-19402.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84330,
+    "image_id": 5130,
+    "ann_id": 31362,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84330
+    ],
+    "sentences": [
+      {
+        "sent_id": 84330,
+        "raw": "The largest building located above the smallest building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 32,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09373.jpg}\t{The largest building located above the smallest building}\t{DIOR/val/images/09373-19406.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84331,
+    "image_id": 5130,
+    "ann_id": 31363,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84331
+    ],
+    "sentences": [
+      {
+        "sent_id": 84331,
+        "raw": "The swimming pool located on the left side of the basketball court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 33,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09373.jpg}\t{The swimming pool located on the left side of the basketball court}\t{DIOR/val/images/09373-19403.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84332,
+    "image_id": 5130,
+    "ann_id": 31365,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84332
+    ],
+    "sentences": [
+      {
+        "sent_id": 84332,
+        "raw": "Tennis court located on the right side of the swimming pool"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 34,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09373.jpg}\t{Tennis court located on the right side of the swimming pool}\t{DIOR/val/images/09373-19401.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84333,
+    "image_id": 5135,
+    "ann_id": 31393,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84333
+    ],
+    "sentences": [
+      {
+        "sent_id": 84333,
+        "raw": "The smallest baseball field located between the tennis court and the football field on the right side of the image"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 35,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09396.jpg}\t{The smallest baseball field located between the tennis court and the football field on the right side of the image}\t{DIOR/val/images/09396-19431.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84334,
+    "image_id": 5135,
+    "ann_id": 31394,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84334
+    ],
+    "sentences": [
+      {
+        "sent_id": 84334,
+        "raw": "The largest baseball field located on the left side of the smallest tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 36,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09396.jpg}\t{The largest baseball field located on the left side of the smallest tennis court}\t{DIOR/val/images/09396-19430.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84335,
+    "image_id": 5156,
+    "ann_id": 31493,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84335
+    ],
+    "sentences": [
+      {
+        "sent_id": 84335,
+        "raw": "Tennis court located in the upper left corner of the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 37,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09523.jpg}\t{Tennis court located in the upper left corner of the parking lot}\t{DIOR/val/images/09523-19538.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84336,
+    "image_id": 5177,
+    "ann_id": 31591,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84336
+    ],
+    "sentences": [
+      {
+        "sent_id": 84336,
+        "raw": "The spectator stand located on the left side of the baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 38,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09617.jpg}\t{The spectator stand located on the left side of the baseball field}\t{DIOR/val/images/09617-19638.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84337,
+    "image_id": 5177,
+    "ann_id": 31593,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84337
+    ],
+    "sentences": [
+      {
+        "sent_id": 84337,
+        "raw": "Tennis court located on the left side of the baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 39,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09617.jpg}\t{Tennis court located on the left side of the baseball field}\t{DIOR/val/images/09617-19636.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84338,
+    "image_id": 5177,
+    "ann_id": 31594,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84338
+    ],
+    "sentences": [
+      {
+        "sent_id": 84338,
+        "raw": "The baseball field located on the right side of the football field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 40,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09617.jpg}\t{The baseball field located on the right side of the football field}\t{DIOR/val/images/09617-19640.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84339,
+    "image_id": 5177,
+    "ann_id": 31595,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84339
+    ],
+    "sentences": [
+      {
+        "sent_id": 84339,
+        "raw": "The football field located above the tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 41,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09617.jpg}\t{The football field located above the tennis court}\t{DIOR/val/images/09617-19637.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84340,
+    "image_id": 5188,
+    "ann_id": 31641,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84340
+    ],
+    "sentences": [
+      {
+        "sent_id": 84340,
+        "raw": "Swimming pool located above the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 42,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09658.jpg}\t{Swimming pool located above the parking lot}\t{DIOR/val/images/09658-19684.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84341,
+    "image_id": 5194,
+    "ann_id": 31678,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84341
+    ],
+    "sentences": [
+      {
+        "sent_id": 84341,
+        "raw": "White truck located at the bottom right corner of the gray roof building above the image"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 43,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09702.jpg}\t{White truck located at the bottom right corner of the gray roof building above the image}\t{DIOR/val/images/09702-19726.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84342,
+    "image_id": 5194,
+    "ann_id": 31680,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84342
+    ],
+    "sentences": [
+      {
+        "sent_id": 84342,
+        "raw": "The gray roof building located between the tennis court and the gray roof building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 44,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09702.jpg}\t{The gray roof building located between the tennis court and the gray roof building}\t{DIOR/val/images/09702-19724.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84343,
+    "image_id": 5202,
+    "ann_id": 31726,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84343
+    ],
+    "sentences": [
+      {
+        "sent_id": 84343,
+        "raw": "The blue sedan parked in the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 45,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09759.jpg}\t{The blue sedan parked in the parking lot}\t{DIOR/val/images/09759-19775.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84344,
+    "image_id": 5207,
+    "ann_id": 31750,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84344
+    ],
+    "sentences": [
+      {
+        "sent_id": 84344,
+        "raw": "The football field located on the right side of the tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 46,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09781.jpg}\t{The football field located on the right side of the tennis court}\t{DIOR/val/images/09781-19793.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84345,
+    "image_id": 5211,
+    "ann_id": 31769,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84345
+    ],
+    "sentences": [
+      {
+        "sent_id": 84345,
+        "raw": "The blue sedan located in the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 47,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09791.jpg}\t{The blue sedan located in the parking lot}\t{DIOR/val/images/09791-19820.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84346,
+    "image_id": 5216,
+    "ann_id": 31796,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84346
+    ],
+    "sentences": [
+      {
+        "sent_id": 84346,
+        "raw": "Aircraft parked on the apron"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 48,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09809.jpg}\t{Aircraft parked on the apron}\t{DIOR/val/images/09809-19841.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84347,
+    "image_id": 5248,
+    "ann_id": 31957,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84347
+    ],
+    "sentences": [
+      {
+        "sent_id": 84347,
+        "raw": "The black sedan located on the left side of the light blue sedan"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 49,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/09944.jpg}\t{The black sedan located on the left side of the light blue sedan}\t{DIOR/val/images/09944-20009.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84348,
+    "image_id": 5265,
+    "ann_id": 32046,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84348
+    ],
+    "sentences": [
+      {
+        "sent_id": 84348,
+        "raw": "Tennis court located on the left side of the gray roofed building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 50,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10026.jpg}\t{Tennis court located on the left side of the gray roofed building}\t{DIOR/val/images/10026-20087.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84349,
+    "image_id": 5267,
+    "ann_id": 32050,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84349
+    ],
+    "sentences": [
+      {
+        "sent_id": 84349,
+        "raw": "The basketball court located on the left side of the through road"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 51,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10037.jpg}\t{The basketball court located on the left side of the through road}\t{DIOR/val/images/10037-20097.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84350,
+    "image_id": 5267,
+    "ann_id": 32053,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84350
+    ],
+    "sentences": [
+      {
+        "sent_id": 84350,
+        "raw": "A dark grey roofed building located on the left side of the through road"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 52,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10037.jpg}\t{A dark grey roofed building located on the left side of the through road}\t{DIOR/val/images/10037-20098.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84351,
+    "image_id": 5277,
+    "ann_id": 32104,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84351
+    ],
+    "sentences": [
+      {
+        "sent_id": 84351,
+        "raw": "Parking lot located above the baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 53,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10080.jpg}\t{Parking lot located above the baseball field}\t{DIOR/val/images/10080-20146.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84352,
+    "image_id": 5279,
+    "ann_id": 32118,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84352
+    ],
+    "sentences": [
+      {
+        "sent_id": 84352,
+        "raw": "The playground located above the largest building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 54,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10084.jpg}\t{The playground located above the largest building}\t{DIOR/val/images/10084-20158.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84353,
+    "image_id": 5282,
+    "ann_id": 32131,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84353
+    ],
+    "sentences": [
+      {
+        "sent_id": 84353,
+        "raw": "Parking lot located above the basketball court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 55,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10096.jpg}\t{Parking lot located above the basketball court}\t{DIOR/val/images/10096-20174.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84354,
+    "image_id": 5289,
+    "ann_id": 32169,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84354
+    ],
+    "sentences": [
+      {
+        "sent_id": 84354,
+        "raw": "The basketball court located on the left side of the road"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 56,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10136.jpg}\t{The basketball court located on the left side of the road}\t{DIOR/val/images/10136-20215.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84355,
+    "image_id": 5295,
+    "ann_id": 32195,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84355
+    ],
+    "sentences": [
+      {
+        "sent_id": 84355,
+        "raw": "The black car in the middle of the lawn on both sides"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 57,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10158.jpg}\t{The black car in the middle of the lawn on both sides}\t{DIOR/val/images/10158-20242.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84356,
+    "image_id": 5295,
+    "ann_id": 32196,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84356
+    ],
+    "sentences": [
+      {
+        "sent_id": 84356,
+        "raw": "The red car located in the upper right corner of the white pickup truck"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 58,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10158.jpg}\t{The red car located in the upper right corner of the white pickup truck}\t{DIOR/val/images/10158-20241.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84357,
+    "image_id": 5295,
+    "ann_id": 32197,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84357
+    ],
+    "sentences": [
+      {
+        "sent_id": 84357,
+        "raw": "White pickup truck located under the left lawn"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 59,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10158.jpg}\t{White pickup truck located under the left lawn}\t{DIOR/val/images/10158-20240.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84358,
+    "image_id": 5299,
+    "ann_id": 32216,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84358
+    ],
+    "sentences": [
+      {
+        "sent_id": 84358,
+        "raw": "Red vehicles located above the through road"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 60,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10168.jpg}\t{Red vehicles located above the through road}\t{DIOR/val/images/10168-20265.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84359,
+    "image_id": 5299,
+    "ann_id": 32217,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84359
+    ],
+    "sentences": [
+      {
+        "sent_id": 84359,
+        "raw": "Silver vehicles located above the through road"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 61,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10168.jpg}\t{Silver vehicles located above the through road}\t{DIOR/val/images/10168-20264.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84360,
+    "image_id": 5302,
+    "ann_id": 32236,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84360
+    ],
+    "sentences": [
+      {
+        "sent_id": 84360,
+        "raw": "The rugby field on the left side of the smallest baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 62,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10181.jpg}\t{The rugby field on the left side of the smallest baseball field}\t{DIOR/val/images/10181-20275.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84361,
+    "image_id": 5304,
+    "ann_id": 32245,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84361
+    ],
+    "sentences": [
+      {
+        "sent_id": 84361,
+        "raw": "The baseball field located in the lower right corner of the largest football field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 63,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10187.jpg}\t{The baseball field located in the lower right corner of the largest football field}\t{DIOR/val/images/10187-20288.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84362,
+    "image_id": 5319,
+    "ann_id": 32308,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84362
+    ],
+    "sentences": [
+      {
+        "sent_id": 84362,
+        "raw": "The blue sedan parked in the parking space"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 64,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10269.jpg}\t{The blue sedan parked in the parking space}\t{DIOR/val/images/10269-20361.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84363,
+    "image_id": 5337,
+    "ann_id": 32412,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84363
+    ],
+    "sentences": [
+      {
+        "sent_id": 84363,
+        "raw": "The white car located on the left side of the black car"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 65,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10355.jpg}\t{The white car located on the left side of the black car}\t{DIOR/val/images/10355-20463.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84364,
+    "image_id": 5337,
+    "ann_id": 32413,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84364
+    ],
+    "sentences": [
+      {
+        "sent_id": 84364,
+        "raw": "A black car located above the road that runs through the image"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 66,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10355.jpg}\t{A black car located above the road that runs through the image}\t{DIOR/val/images/10355-20464.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84365,
+    "image_id": 5363,
+    "ann_id": 32520,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84365
+    ],
+    "sentences": [
+      {
+        "sent_id": 84365,
+        "raw": "The gray car located in the upper left corner of the trash can"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 67,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10514.jpg}\t{The gray car located in the upper left corner of the trash can}\t{DIOR/val/images/10514-20567.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84366,
+    "image_id": 5363,
+    "ann_id": 32523,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84366
+    ],
+    "sentences": [
+      {
+        "sent_id": 84366,
+        "raw": "The red car located at the bottom left of the trash can"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 68,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10514.jpg}\t{The red car located at the bottom left of the trash can}\t{DIOR/val/images/10514-20568.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84367,
+    "image_id": 5363,
+    "ann_id": 32524,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84367
+    ],
+    "sentences": [
+      {
+        "sent_id": 84367,
+        "raw": "The white car located at the bottom left of the trash can"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 69,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10514.jpg}\t{The white car located at the bottom left of the trash can}\t{DIOR/val/images/10514-20566.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84368,
+    "image_id": 5366,
+    "ann_id": 32533,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84368
+    ],
+    "sentences": [
+      {
+        "sent_id": 84368,
+        "raw": "The shot put field located on the right side of the baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 70,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10533.jpg}\t{The shot put field located on the right side of the baseball field}\t{DIOR/val/images/10533-20579.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84369,
+    "image_id": 5367,
+    "ann_id": 32542,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84369
+    ],
+    "sentences": [
+      {
+        "sent_id": 84369,
+        "raw": "The red sedan located on the right side of the white car"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 71,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10535.jpg}\t{The red sedan located on the right side of the white car}\t{DIOR/val/images/10535-20590.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84370,
+    "image_id": 5405,
+    "ann_id": 32743,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84370
+    ],
+    "sentences": [
+      {
+        "sent_id": 84370,
+        "raw": "The black car located on the right side of the gray car"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 72,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10812.jpg}\t{The black car located on the right side of the gray car}\t{DIOR/val/images/10812-20788.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84371,
+    "image_id": 5411,
+    "ann_id": 32776,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84371
+    ],
+    "sentences": [
+      {
+        "sent_id": 84371,
+        "raw": "The largest building located on the left side of the baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 73,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10876.jpg}\t{The largest building located on the left side of the baseball field}\t{DIOR/val/images/10876-20824.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84372,
+    "image_id": 5415,
+    "ann_id": 32807,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84372
+    ],
+    "sentences": [
+      {
+        "sent_id": 84372,
+        "raw": "The football field located at the bottom left of the smallest gray building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 74,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/10905.jpg}\t{The football field located at the bottom left of the smallest gray building}\t{DIOR/val/images/10905-20846.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84373,
+    "image_id": 5429,
+    "ann_id": 32870,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84373
+    ],
+    "sentences": [
+      {
+        "sent_id": 84373,
+        "raw": "Aircraft located beneath the building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 75,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11042.jpg}\t{Aircraft located beneath the building}\t{DIOR/val/images/11042-20915.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84374,
+    "image_id": 5429,
+    "ann_id": 32871,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84374
+    ],
+    "sentences": [
+      {
+        "sent_id": 84374,
+        "raw": "Parking lot located below the building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 76,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11042.jpg}\t{Parking lot located below the building}\t{DIOR/val/images/11042-20917.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84375,
+    "image_id": 5429,
+    "ann_id": 32872,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84375
+    ],
+    "sentences": [
+      {
+        "sent_id": 84375,
+        "raw": "The smallest lawn located beneath the aircraft"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 77,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11042.jpg}\t{The smallest lawn located beneath the aircraft}\t{DIOR/val/images/11042-20918.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84376,
+    "image_id": 5429,
+    "ann_id": 32873,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84376
+    ],
+    "sentences": [
+      {
+        "sent_id": 84376,
+        "raw": "Buildings located above the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 78,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11042.jpg}\t{Buildings located above the parking lot}\t{DIOR/val/images/11042-20916.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84377,
+    "image_id": 5429,
+    "ann_id": 32874,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84377
+    ],
+    "sentences": [
+      {
+        "sent_id": 84377,
+        "raw": "The largest lawn located on the right side of the aircraft"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 79,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11042.jpg}\t{The largest lawn located on the right side of the aircraft}\t{DIOR/val/images/11042-20919.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84378,
+    "image_id": 5430,
+    "ann_id": 32876,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84378
+    ],
+    "sentences": [
+      {
+        "sent_id": 84378,
+        "raw": "The largest gray building located in the upper right corner of the football field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 80,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11046.jpg}\t{The largest gray building located in the upper right corner of the football field}\t{DIOR/val/images/11046-20922.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84379,
+    "image_id": 5430,
+    "ann_id": 32877,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84379
+    ],
+    "sentences": [
+      {
+        "sent_id": 84379,
+        "raw": "The baseball field located beneath the largest building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 81,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11046.jpg}\t{The baseball field located beneath the largest building}\t{DIOR/val/images/11046-20921.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84380,
+    "image_id": 5435,
+    "ann_id": 32898,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84380
+    ],
+    "sentences": [
+      {
+        "sent_id": 84380,
+        "raw": "The blue swimming pool located on the left side of the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 82,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11072.jpg}\t{The blue swimming pool located on the left side of the parking lot}\t{DIOR/val/images/11072-20945.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84381,
+    "image_id": 5435,
+    "ann_id": 32904,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84381
+    ],
+    "sentences": [
+      {
+        "sent_id": 84381,
+        "raw": "Parking lot located on the left side of the playground"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 83,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11072.jpg}\t{Parking lot located on the left side of the playground}\t{DIOR/val/images/11072-20946.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84382,
+    "image_id": 5436,
+    "ann_id": 32911,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84382
+    ],
+    "sentences": [
+      {
+        "sent_id": 84382,
+        "raw": "The largest dark gray building on the right side of the baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 84,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11083.jpg}\t{The largest dark gray building on the right side of the baseball field}\t{DIOR/val/images/11083-20952.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84383,
+    "image_id": 5436,
+    "ann_id": 32912,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84383
+    ],
+    "sentences": [
+      {
+        "sent_id": 84383,
+        "raw": "The baseball field located in the lower left corner of the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 85,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11083.jpg}\t{The baseball field located in the lower left corner of the parking lot}\t{DIOR/val/images/11083-20951.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84384,
+    "image_id": 5443,
+    "ann_id": 32941,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84384
+    ],
+    "sentences": [
+      {
+        "sent_id": 84384,
+        "raw": "The largest spectator stand located above the football field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 86,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11185.jpg}\t{The largest spectator stand located above the football field}\t{DIOR/val/images/11185-20988.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84385,
+    "image_id": 5443,
+    "ann_id": 32945,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84385
+    ],
+    "sentences": [
+      {
+        "sent_id": 84385,
+        "raw": "The football field located above the smallest spectator stand"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 87,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11185.jpg}\t{The football field located above the smallest spectator stand}\t{DIOR/val/images/11185-20985.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84386,
+    "image_id": 5447,
+    "ann_id": 32966,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84386
+    ],
+    "sentences": [
+      {
+        "sent_id": 84386,
+        "raw": "Tennis court located on the left side of the white building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 88,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11233.jpg}\t{Tennis court located on the left side of the white building}\t{DIOR/val/images/11233-21011.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84387,
+    "image_id": 5447,
+    "ann_id": 32968,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84387
+    ],
+    "sentences": [
+      {
+        "sent_id": 84387,
+        "raw": "A baseball field located above a tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 89,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11233.jpg}\t{A baseball field located above a tennis court}\t{DIOR/val/images/11233-21012.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84388,
+    "image_id": 5459,
+    "ann_id": 33028,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84388
+    ],
+    "sentences": [
+      {
+        "sent_id": 84388,
+        "raw": "The red car located in the upper right corner of the white roofed building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 90,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11335.jpg}\t{The red car located in the upper right corner of the white roofed building}\t{DIOR/val/images/11335-21077.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84389,
+    "image_id": 5464,
+    "ann_id": 33065,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84389
+    ],
+    "sentences": [
+      {
+        "sent_id": 84389,
+        "raw": "The football field located above the gray spectator stand"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 91,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11392.jpg}\t{The football field located above the gray spectator stand}\t{DIOR/val/images/11392-21105.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84390,
+    "image_id": 5465,
+    "ann_id": 33070,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84390
+    ],
+    "sentences": [
+      {
+        "sent_id": 84390,
+        "raw": "A tennis court located in the upper right corner of a small baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 92,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11397.jpg}\t{A tennis court located in the upper right corner of a small baseball field}\t{DIOR/val/images/11397-21114.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84391,
+    "image_id": 5465,
+    "ann_id": 33074,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84391
+    ],
+    "sentences": [
+      {
+        "sent_id": 84391,
+        "raw": "Rugby field located below the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 93,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11397.jpg}\t{Rugby field located below the parking lot}\t{DIOR/val/images/11397-21111.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84392,
+    "image_id": 5471,
+    "ann_id": 33098,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84392
+    ],
+    "sentences": [
+      {
+        "sent_id": 84392,
+        "raw": "Parking lot located on the left side of the building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 94,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11509.jpg}\t{Parking lot located on the left side of the building}\t{DIOR/val/images/11509-21144.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84393,
+    "image_id": 5471,
+    "ann_id": 33101,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84393
+    ],
+    "sentences": [
+      {
+        "sent_id": 84393,
+        "raw": "Tennis court located on the left side of the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 95,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11509.jpg}\t{Tennis court located on the left side of the parking lot}\t{DIOR/val/images/11509-21139.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84394,
+    "image_id": 5477,
+    "ann_id": 33133,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84394
+    ],
+    "sentences": [
+      {
+        "sent_id": 84394,
+        "raw": "The rugby field located in the middle of the audience seat"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 96,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11564.jpg}\t{The rugby field located in the middle of the audience seat}\t{DIOR/val/images/11564-21175.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84395,
+    "image_id": 5482,
+    "ann_id": 33165,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84395
+    ],
+    "sentences": [
+      {
+        "sent_id": 84395,
+        "raw": "A white sedan located beneath the road that runs through the image"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 97,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11614.jpg}\t{A white sedan located beneath the road that runs through the image}\t{DIOR/val/images/11614-21212.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84396,
+    "image_id": 5482,
+    "ann_id": 33167,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84396
+    ],
+    "sentences": [
+      {
+        "sent_id": 84396,
+        "raw": "The truck located in the upper right corner of the white sedan"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 98,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11614.jpg}\t{The truck located in the upper right corner of the white sedan}\t{DIOR/val/images/11614-21210.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84397,
+    "image_id": 5486,
+    "ann_id": 33183,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84397
+    ],
+    "sentences": [
+      {
+        "sent_id": 84397,
+        "raw": "The smallest baseball field located below the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 99,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11636.jpg}\t{The smallest baseball field located below the parking lot}\t{DIOR/val/images/11636-21226.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84398,
+    "image_id": 5486,
+    "ann_id": 33184,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84398
+    ],
+    "sentences": [
+      {
+        "sent_id": 84398,
+        "raw": "The largest baseball field located on the left side of the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 100,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DIOR/val/images/11636.jpg}\t{The largest baseball field located on the left side of the parking lot}\t{DIOR/val/images/11636-21225.jpg}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84399,
+    "image_id": 5491,
+    "ann_id": 33218,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84399
+    ],
+    "sentences": [
+      {
+        "sent_id": 84399,
+        "raw": "Tennis court located below the parking lot"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 101,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P0131.png}\t{Tennis court located below the parking lot}\t{DOTAV2/val/images/P0131-22608.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84400,
+    "image_id": 5492,
+    "ann_id": 33221,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84400
+    ],
+    "sentences": [
+      {
+        "sent_id": 84400,
+        "raw": "The largest building located beneath the lake"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 102,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P0143.png}\t{The largest building located beneath the lake}\t{DOTAV2/val/images/P0143-22616.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84401,
+    "image_id": 5503,
+    "ann_id": 33281,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84401
+    ],
+    "sentences": [
+      {
+        "sent_id": 84401,
+        "raw": "The basketball court below the football field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 103,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P0242.png}\t{The basketball court below the football field}\t{DOTAV2/val/images/P0242-22674.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84402,
+    "image_id": 5503,
+    "ann_id": 33282,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84402
+    ],
+    "sentences": [
+      {
+        "sent_id": 84402,
+        "raw": "The football field located above the basketball court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 104,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P0242.png}\t{The football field located above the basketball court}\t{DOTAV2/val/images/P0242-22675.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84403,
+    "image_id": 5535,
+    "ann_id": 33438,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84403
+    ],
+    "sentences": [
+      {
+        "sent_id": 84403,
+        "raw": "The football field on the right side of the baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 105,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P0673.png}\t{The football field on the right side of the baseball field}\t{DOTAV2/val/images/P0673-22833.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84404,
+    "image_id": 5535,
+    "ann_id": 33440,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84404
+    ],
+    "sentences": [
+      {
+        "sent_id": 84404,
+        "raw": "Tennis court located above the white building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 106,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P0673.png}\t{Tennis court located above the white building}\t{DOTAV2/val/images/P0673-22832.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84405,
+    "image_id": 5535,
+    "ann_id": 33441,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84405
+    ],
+    "sentences": [
+      {
+        "sent_id": 84405,
+        "raw": "The baseball field located in the upper left corner of the tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 107,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P0673.png}\t{The baseball field located in the upper left corner of the tennis court}\t{DOTAV2/val/images/P0673-22834.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84406,
+    "image_id": 5535,
+    "ann_id": 33442,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84406
+    ],
+    "sentences": [
+      {
+        "sent_id": 84406,
+        "raw": "The white building located below the basketball court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 108,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P0673.png}\t{The white building located below the basketball court}\t{DOTAV2/val/images/P0673-22830.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84407,
+    "image_id": 5555,
+    "ann_id": 33548,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84407
+    ],
+    "sentences": [
+      {
+        "sent_id": 84407,
+        "raw": "A football field located above a baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 109,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P2011.png}\t{A football field located above a baseball field}\t{DOTAV2/val/images/P2011-22938.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84408,
+    "image_id": 5558,
+    "ann_id": 33561,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84408
+    ],
+    "sentences": [
+      {
+        "sent_id": 84408,
+        "raw": "The tennis court below the baseball field"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 110,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P2121.png}\t{The tennis court below the baseball field}\t{DOTAV2/val/images/P2121-22950.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84409,
+    "image_id": 5558,
+    "ann_id": 33563,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84409
+    ],
+    "sentences": [
+      {
+        "sent_id": 84409,
+        "raw": "A baseball field located above a tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 111,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P2121.png}\t{A baseball field located above a tennis court}\t{DOTAV2/val/images/P2121-22952.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84410,
+    "image_id": 5558,
+    "ann_id": 33564,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84410
+    ],
+    "sentences": [
+      {
+        "sent_id": 84410,
+        "raw": "The football field located on the left side of the tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 112,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P2121.png}\t{The football field located on the left side of the tennis court}\t{DOTAV2/val/images/P2121-22953.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84411,
+    "image_id": 5566,
+    "ann_id": 33618,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84411
+    ],
+    "sentences": [
+      {
+        "sent_id": 84411,
+        "raw": "The spectator stand located on the right side of the tennis court"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 113,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{DOTAV2/val/images/P2595.png}\t{The spectator stand located on the right side of the tennis court}\t{DOTAV2/val/images/P2595-23012.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84412,
+    "image_id": 5572,
+    "ann_id": 33664,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84412
+    ],
+    "sentences": [
+      {
+        "sent_id": 84412,
+        "raw": "Dark red vehicle located on the left side of the orange roofed building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 114,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{potsdam/val/images/top_potsdam_7_11_RGB_row0_col3.png}\t{Dark red vehicle located on the left side of the orange roofed building}\t{potsdam/val/images/top_potsdam_7_11_RGB_row0_col3-25720.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84413,
+    "image_id": 5572,
+    "ann_id": 33665,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84413
+    ],
+    "sentences": [
+      {
+        "sent_id": 84413,
+        "raw": "The bright red sedan located on the left side of the orange roofed building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 115,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{potsdam/val/images/top_potsdam_7_11_RGB_row0_col3.png}\t{The bright red sedan located on the left side of the orange roofed building}\t{potsdam/val/images/top_potsdam_7_11_RGB_row0_col3-25719.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84414,
+    "image_id": 5579,
+    "ann_id": 33714,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84414
+    ],
+    "sentences": [
+      {
+        "sent_id": 84414,
+        "raw": "A blue sedan located in a roadside parking space"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 116,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8.png}\t{A blue sedan located in a roadside parking space}\t{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8-25769.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84415,
+    "image_id": 5579,
+    "ann_id": 33716,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84415
+    ],
+    "sentences": [
+      {
+        "sent_id": 84415,
+        "raw": "The light gray sedan located at the bottom left of the red car"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 117,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8.png}\t{The light gray sedan located at the bottom left of the red car}\t{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8-25773.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84416,
+    "image_id": 5579,
+    "ann_id": 33717,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84416
+    ],
+    "sentences": [
+      {
+        "sent_id": 84416,
+        "raw": "The white sedan located on the left side of the light gray sedan"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 118,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8.png}\t{The white sedan located on the left side of the light gray sedan}\t{potsdam/val/images/top_potsdam_7_11_RGB_row4_col8-25772.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84417,
+    "image_id": 5597,
+    "ann_id": 33839,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84417
+    ],
+    "sentences": [
+      {
+        "sent_id": 84417,
+        "raw": "A red sedan driving on a continuous road"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 119,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8.png}\t{A red sedan driving on a continuous road}\t{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8-25898.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84418,
+    "image_id": 5597,
+    "ann_id": 33840,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84418
+    ],
+    "sentences": [
+      {
+        "sent_id": 84418,
+        "raw": "The blue vehicle located at the bottom left of the largest orange building"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 120,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8.png}\t{The blue vehicle located at the bottom left of the largest orange building}\t{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8-25900.png}",
+    "source_line_ending": "\n"
+  },
+  {
+    "ref_id": 84419,
+    "image_id": 5597,
+    "ann_id": 33849,
+    "category_id": 1,
+    "split": "val",
+    "dataset": "M³RRSIS-D",
+    "split_by": "unc",
+    "sent_ids": [
+      84419
+    ],
+    "sentences": [
+      {
+        "sent_id": 84419,
+        "raw": "The largest orange roof building located above the orange sedan"
+      }
+    ],
+    "source_txt": "M3_L5_val_trimmed.txt",
+    "source_line": 121,
+    "source_raw_line": "{M³RRSIS-D}\t{unc}\t{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8.png}\t{The largest orange roof building located above the orange sedan}\t{potsdam/val/images/top_potsdam_7_12_RGB_row0_col8-25895.png}",
+    "source_line_ending": "\n"
+  }
+]
